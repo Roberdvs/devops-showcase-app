@@ -22,7 +22,7 @@ application:
         # PR #234), while a registry prefix such as "docker.io/" makes it call
         # that literal host, which the Dependabot proxy blocks. "library/postgres"
         # avoids both and still resolves to docker.io/library/postgres.
-        image: library/postgres:18-alpine
+        image: library/postgres:19-alpine
         env:
           - name: DB_HOST
             value: postgresql
